@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Kopi Rafa | Hangat & Produktif</title>
+    <link rel="shortcut icon" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Kedai Kopi Rafa Logo">
+                <span>Kedai Kopi Rafa</span>
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#tentang" class="nav-link">Cerita Kami</a>
+                <a href="#menu" class="nav-link">Eksplor Rasa</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-image-wrapper">
+                <div class="hero-bg-shape"></div>
+                <img src="images/hero-coffee.png" alt="Sajian Kopi Terbaik Rafa" class="hero-img">
+                <div class="floating-bean bean-1"></div>
+                <div class="floating-bean bean-2"></div>
+            </div>
+
+            <div class="hero-text">
+                <div class="badge-wrapper">
+                    <span class="hero-tag">Ruang Ketiga Kamu</span>
+                </div>
+                <h1>Seduhan Hangat untuk Ide yang <span class="italic-text">Mengalir</span></h1>
+                <p>Lebih dari sekadar kafe. Kedai Kopi Rafa adalah tempat bertemunya kenyamanan rumah dengan produktivitas ruang kerja.</p>
+                
+                <div class="hero-cta">
+                    <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                    <a href="#tentang" class="btn btn-secondary">Cerita Kami</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="about-section">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="images/cafe.jpg" alt="Suasana Cozy Kedai Kopi Rafa">
+                    <div class="experience-badge">
+                        <h3>WIFI 100 Mbps</h3>
+                        <p>Nyaman Berjam-jam</p>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2>Sudut Tenang di Tengah <br>Hiruk Pikuk Kota</h2>
+                    <p>Kami menyadari bahwa secangkir kopi berharga lebih saat dinikmati di ruang yang tepat. Didesain dengan nuansa <em>earthy</em> yang hangat, Kedai Kopi Rafa hadir sebagai kolaborator setia bagi para pekerja kreatif, mahasiswa, dan penikmat kopi yang mendambakan ketenangan sekaligus fokus.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-plug"></i>
+                            <span>Power Outlet melimpah</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-couch"></i>
+                            <span>Kursi Ergonomis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="section-header">
+                <h2>Menu Pilihan Hari Ini</h2>
+                <p>Diracik presisi oleh barista berpengalaman untuk menemani setiap tenggat waktu dan obrolanmu.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <div class="menu-card card-small" data-category="bold">
+                    <div class="card-img-holder">
+                        <img src="images/espresso.png" alt="Espresso">
+                    </div>
+                    <div class="card-info">
+                        <h3>Espresso Shot</h3>
+                        <p class="price">Rp 18.000</p>
+                        <button class="btn-order">Pesan <i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card card-large" data-category="creamy">
+                    <div class="card-badge">Best Seller</div>
+                    <div class="card-img-holder">
+                        <img src="images/cappuccino.png" alt="Cappuccino">
+                    </div>
+                    <div class="card-info">
+                        <h3>Rafa Cappuccino</h3>
+                        <p class="description">Sentuhan lembut milk foam dengan espresso blend house-blend khas Rafa.</p>
+                        <p class="price">Rp 28.000</p>
+                        <button class="btn-order">Pesan <i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card card-medium" data-category="smooth">
+                    <div class="card-img-holder">
+                        <img src="images/latte.png" alt="Cafe Latte">
+                    </div>
+                    <div class="card-info">
+                        <h3>Vanilla Latte</h3>
+                        <p class="price">Rp 26.000</p>
+                        <button class="btn-order">Pesan <i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESERVASI SPACE SECTION -->
+        <section id="reservasi" class="reservation-section">
+            <div class="section-header">
+                <h2>Pesan Sudut Produktifmu</h2>
+                <p>Amankan meja dengan fasilitas colokan terbaik sebelum kamu datang ke kedai.</p>
+            </div>
+
+            <div class="reservation-container">
+                <!-- Pilihan Area (Tabs) -->
+                <div class="space-tabs">
+                    <button class="tab-btn active" data-space="Indoor AC (Quiet Zone)">
+                        <i class="fas fa-snowflake"></i> Indoor AC
+                    </button>
+                    <button class="tab-btn" data-space="Outdoor Garden (Smoking)">
+                        <i class="fas fa-cloud"></i> Outdoor
+                    </button>
+                    <button class="tab-btn" data-space="Private Meeting Room">
+                        <i class="fas fa-users"></i> Meeting Room
+                    </button>
+                </div>
+
+                <!-- Form Singkat Reservasi -->
+                <div class="reservation-box">
+                    <form id="res-form" onsubmit="event.preventDefault();">
+                        <div class="res-grid">
+                            <div class="form-group-res">
+                                <label for="res-name">Nama</label>
+                                <input type="text" id="res-name" placeholder="Nama lengkap" required>
+                            </div>
+                            <div class="form-group-res">
+                                <label for="res-date">Tanggal</label>
+                                <input type="date" id="res-date" required>
+                            </div>
+                            <div class="form-group-res">
+                                <label for="res-time">Jam Datang</label>
+                                <input type="time" id="res-time" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-res">
+                            <span>Cek Ketersediaan via WhatsApp</span> <i class="fab fa-whatsapp"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col footer-brand">
+                <img src="images/logo.png" alt="Logo Kopi Rafa">
+                <p>Menyeduh kebahagiaan dan produktivitas langsung ke cangkirmu. Ruang ternyaman untuk ide kreatifmu.</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/rafaeldamanikk/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@rafaeldamanikk" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://twitter.com/rafaeldamanikk" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col footer-info">
+                <h3>Hubungi Kami</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Jl. Siborongborong - Parapat</p>
+                <p><i class="fas fa-phone-alt"></i> +62 822-7736-1612</p>
+                <p><i class="fas fa-envelope"></i> rafaeldamanik3@gmail.com</p>
+                <p><i class="fas fa-clock"></i> Setiap Hari: 09.00 - 23.00 WIB</p>
+            </div>
+
+            <div class="footer-col footer-form">
+                <h3>Kirim Pesan</h3>
+                <form id="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <input type="text" id="form-name" placeholder="Nama Kamu" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="form-email" placeholder="Email Kamu" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="form-message" rows="3" placeholder="Pesan atau Saran..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <span>Kirim</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kedai Kopi Rafa. Crafted for productive minds.</p>
+        </div>
+    </footer>
+
+    <button id="scroll-to-top" class="scroll-top-btn" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- TOMBOL FLOATING WHATSAPP -->
+    <a href="https://wa.me/6282277361612?text=Halo%20Kedai%20Kopi%20Rafa%2C%20saya%20ingin%20tanya%20tentang%20menu%20atau%20reservasi%20tempat..." 
+        target="_blank" 
+        class="whatsapp-btn" 
+        id="whatsapp-floating"
+        aria-label="Hubungi kami via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">Tanya Kopi Rafa</span>
+    </a>
+
+    <!-- TOMBOL SCROLL TO TOP -->
+    <button id="scroll-to-top" class="scroll-top-btn" aria-label="Kembali ke atas">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- External JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
